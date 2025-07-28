@@ -1,0 +1,35 @@
+     * Extent Reports is a popular reporting library used with Selenium Java to generate detailed, 
+	 * customizable, and interactive HTML test reports.
+	 * It helps testers and developers visualize test execution results, including pass/fail statuses, 
+	 * logs, screenshots, and other metadata, in an organized and user-friendly format.
+	 * It can be integrated with TestNG, JUnit, or any Java-based framework.
+	 * 
+	 * ✅ Key Features
+			Rich HTML reports with charts
+			Status logs: PASS, FAIL, SKIP
+			Screenshots for failed steps
+			Time tracking for test execution
+			Multiple report views: dashboard, test, logs
+			Supports multiple testers and environments
+			
+	 * Key Classes in Extent Reports
+	 * ExtentSparkReporter: This class is responsible for generating the HTML reports.(replaces ExtentHtmlReporter in older versions).
+	 * 					   You attach this reporter to the ExtentReports instance.
+	 * 					   Supports configuration like report’s theme (light/dark), file path, title.
+	 * 
+	 * ExtentReports: The main class that manages the report generation and attaches reporters.
+	 * Key Methods:
+			attachReporter(ExtentSparkReporter reporter): Attaches a reporter like ExtentSparkReporter to generate reports.
+			createTest(String name): Creates an individual test in the report.
+			flush(): Writes all the accumulated logs to the report.
+			setSystemInfo(String key, String value): Adds system information (e.g., OS version, browser version) to the report.
+	 * 
+	 * ExtentTest: This class represents an individual test case within your report and used to log test details.
+	 * 			   You create an ExtentTest object for each test method you want to report on. 
+	 * Key Methods:
+			pass(String message): Logs a PASS status with the provided message.
+			fail(String message): Logs a FAIL status with the message.
+			info(String message): Adds general INFO messages (e.g., before starting a test).
+			skip(String message): Marks the test as skipped.
+			log(Status status, String message): Logs a custom status with a message.
+	 * Status: Enum for logging test statuses (e.g., PASS, FAIL, INFO, WARNING, SKIP).

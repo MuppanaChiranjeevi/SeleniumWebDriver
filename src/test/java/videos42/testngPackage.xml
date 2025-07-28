@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="videos42.Program91"/>
+      <class name="videos42.Program92"/>
+      <class name="videos42.Program93"/>
+      <class name="videos42.Program94"/>
+      <class name="videos42.Program95"/>
+      <class name="videos42.Program96"/>
+      <class name="videos42.Program97"/>
+      <class name="videos42.Program98"/>
+      <class name="videos42.Program99"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

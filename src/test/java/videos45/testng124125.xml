@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test name="ParallelClassesTest" parallel="classes" thread-count="3">
+    <classes>
+      <class name="videos45.Program124"/>
+      <class name="videos45.Program125"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

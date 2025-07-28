@@ -1,0 +1,31 @@
+package videos21and22;
+
+import java.util.List;
+
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.edge.EdgeDriver;
+import org.testng.annotations.Test;
+
+public class Program6 {
+
+	@Test
+	public  void testcase1() throws InterruptedException {
+		// TODO Auto-generated method stub
+		
+		WebDriver driver = new EdgeDriver();
+		driver.manage().window().maximize();
+		driver.get("https://www.demoblaze.com/index.html");
+		Thread.sleep(1000);
+		List<WebElement> images = driver.findElements(By.tagName("img"));
+		List<WebElement> links = driver.findElements(By.tagName("a"));
+		System.out.println("Total number of images: "+images.size());
+		System.out.println("Total number of links: "+links.size());
+		
+		
+		driver.quit();
+	}
+
+}

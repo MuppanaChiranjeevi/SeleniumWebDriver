@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!-- In TestNG, thread-count in the XML configuration file controls how many threads are used to run your tests in parallel. 
+It is used in conjunction with the parallel attribute to enable parallel execution of tests, classes, methods, or tests inside a suite.-->
+
+<!-- 
+Attributes: parallel and thread-count
+parallel: Defines what level of parallelism you want.
+"tests": Runs <test> tags in parallel
+"classes": Runs test classes in parallel
+"methods": Runs test methods in parallel
+thread-count: The maximum number of threads to use.
+-->
+
+<suite thread-count="3" name="Suite" parallel="tests">
+  <test  name="CTest">
+    <parameter name="Browser" value="Chrome"></parameter>
+    <parameter name="Url" value="https://opensource-demo.orangehrmlive.com/web/index.php/auth/login"></parameter>
+    <classes>
+      <class name="videos45.Program123"/>
+    </classes>
+  </test> <!-- Test -->
+  <test  name="ETest">
+    <parameter name="Browser" value="Edge"></parameter>
+    <parameter name="Url" value="https://opensource-demo.orangehrmlive.com/web/index.php/auth/login"></parameter>
+    <classes>
+      <class name="videos45.Program123"/>
+    </classes>
+  </test>
+  <test  name="FTest">
+    <parameter name="Browser" value="Firefox"></parameter>
+    <parameter name="Url" value="https://opensource-demo.orangehrmlive.com/web/index.php/auth/login"></parameter>
+    <classes>
+      <class name="videos45.Program123"/>
+    </classes>
+  </test>
+</suite> <!-- Suite -->
